@@ -1,0 +1,43 @@
+/* index.css */
+/* Import bootstrap */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* App-level small helpers */
+.app-shell {
+  min-height: 100vh;
+  background-color: #f8f9fa; /* bootstrap light bg */
+}
+.brand {
+  font-weight: 700;
+}
+.card-thumb {
+  object-fit: cover;
+  height: 160px;
+  width: 100%;
+}
+.card-thumb {
+  object-fit: cover;
+  height: 160px;
+  width: 100%;
+}
+.timeline {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #0d6efd33;
+}
+
+.timeline li::before {
+  content: "●";
+  color: #0d6efd;
+  position: absolute;
+  left: -9px;
+}

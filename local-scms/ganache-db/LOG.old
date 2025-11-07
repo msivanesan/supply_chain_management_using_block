@@ -1,0 +1,17 @@
+2025/10/07-19:18:24.287 27ec Recovering log #12
+2025/10/07-19:18:24.288 27ec Level-0 table #14: started
+2025/10/07-19:18:24.289 27ec Level-0 table #14: 17000 bytes OK
+2025/10/07-19:18:24.292 27ec Delete type=0 #12
+2025/10/07-19:18:24.292 27ec Delete type=3 #10
+2025/10/07-19:21:41.108 3af4 Compacting 2@0 + 0@1 files
+2025/10/07-19:21:41.117 3af4 Generated table #16@0: 89 keys, 24753 bytes
+2025/10/07-19:21:41.117 3af4 Compacted 2@0 + 0@1 files => 24753 bytes
+2025/10/07-19:21:41.117 3af4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/07-19:21:41.118 3af4 Delete type=2 #11
+2025/10/07-19:21:41.118 3af4 Delete type=2 #14
+2025/10/07-19:36:47.441 3af4 Compacting 1@1 + 1@2 files
+2025/10/07-19:36:47.460 3af4 Generated table #17@1: 4774 keys, 1557223 bytes
+2025/10/07-19:36:47.460 3af4 Compacted 1@1 + 1@2 files => 1557223 bytes
+2025/10/07-19:36:47.461 3af4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/07-19:36:47.461 3af4 Delete type=2 #9
+2025/10/07-19:36:47.461 3af4 Delete type=2 #16
